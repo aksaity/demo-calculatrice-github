@@ -39,6 +39,8 @@ int main()
 
 		case 3:
 			std::cout << "Résultat : " << multiplication(a, b) << '\n';
+			break;
+
 		case 4:
 			std::cout << "Résultat : " << division(a, b) << '\n';
 			break;
