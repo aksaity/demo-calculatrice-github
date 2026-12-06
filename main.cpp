@@ -42,7 +42,10 @@ int main()
 			break;
 
 		case 4:
-			std::cout << "Résultat : " << division(a, b) << '\n';
+			if (b == 0)
+				std::cout << "Erreur : division par zéro\n";
+			else
+				std::cout << "Résultat : " << division(a, b) << '\n';
 			break;
 
 		// [operations]
